@@ -3,7 +3,6 @@
   "version": "1.0.0",
   "description": "Cold calling AI agent using Node.js, Express, Twilio, and OpenAI",
   "main": "index.js",
-  "type": "module",
   "scripts": {
     "start": "node index.js"
   },
@@ -25,4 +24,4 @@
     "url": "https://github.com/tkhan33/ai-agent/issues"
   },
   "homepage": "https://github.com/tkhan33/ai-agent#readme"
-}
+  
